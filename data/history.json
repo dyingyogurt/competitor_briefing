@@ -10750,5 +10750,95 @@
       "taptap_rating": 7.9,
       "taptap_review_count": 1823
     }
+  },
+  "2026-11-29": {
+    "yjc": {
+      "name": "三国杀一将成名",
+      "version": "6.5.0.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 2.64308,
+      "review_avg_rating": 4.75,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 82,
+        "negative": 8,
+        "neutral": 1480,
+        "mixed": 0
+      },
+      "bilibili_comment_count": 30,
+      "taptap_rating": 3.3,
+      "taptap_review_count": 6381
+    },
+    "mjs": {
+      "name": "名将杀",
+      "version": "1.0.9",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 4.46989,
+      "review_avg_rating": 3.75,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 706,
+        "negative": 27,
+        "neutral": 746,
+        "mixed": 21
+      },
+      "bilibili_comment_count": 27,
+      "taptap_rating": 8.4,
+      "taptap_review_count": 6867
+    },
+    "yxs": {
+      "name": "英雄杀",
+      "version": "4.32.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 3.33258,
+      "review_avg_rating": 4.0,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 8,
+        "negative": 2,
+        "neutral": 21,
+        "mixed": 0
+      },
+      "bilibili_comment_count": 18,
+      "taptap_rating": 3.8,
+      "taptap_review_count": 2031
+    },
+    "bjp": {
+      "name": "百将牌",
+      "version": "1.9.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 4.2896,
+      "review_avg_rating": 4.5,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 45,
+        "negative": 27,
+        "neutral": 131,
+        "mixed": 21
+      },
+      "bilibili_comment_count": 30,
+      "taptap_rating": 7.9,
+      "taptap_review_count": 1823
+    }
   }
 }
