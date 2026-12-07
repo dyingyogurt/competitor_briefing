@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "mjs",
-  "generated_at": "2026-12-06 16:26:11",
+  "generated_at": "2026-12-07 17:17:54",
   "days_back": 30,
   "nodes": [
     {
       "title": "12月签到送好礼",
       "category": "活动",
-      "publish_date": "2026-12-06",
+      "publish_date": "2026-12-07",
       "event_start": "2026-12-01 00:00:00",
       "event_end": "2027-01-01 23:59:59",
       "source_url": "https://www.taptap.cn/app/737825",
@@ -25,16 +25,6 @@
       "weight": 58
     },
     {
-      "title": "12月3日16：25在线更新通知",
-      "category": "公告",
-      "publish_date": "2026-12-03",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1796-00123-288526.html",
-      "summary": "将军们好：&nbsp; \n\n 感谢各位一直以来的支持与反馈，我们于12月3日16：25完成一次在线更新，您重启游戏客户端后即可生效。&nbsp; \n\n   \n\n 本次更新内容如下：&nbsp; \n\n 修复百连招募活动任务完成后无法领取奖励的问题",
-      "weight": 26
-    },
-    {
       "title": "12月3日05：00停服更新预告",
       "category": "公告",
       "publish_date": "2026-12-02",
@@ -45,14 +35,14 @@
       "weight": 21
     },
     {
-      "title": "名将杀·武将胜率",
-      "category": "新闻",
+      "title": "12月3日16：25在线更新通知",
+      "category": "公告",
       "publish_date": "2026-12-03",
       "event_start": null,
       "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/https://mjs.ztgame.com/act/wjsl/",
-      "summary": "https://mjs.ztgame.com/act/wjsl/",
-      "weight": 19
+      "source_url": "https://mjs.ztgame.com/news/000-1796-00123-288526.html",
+      "summary": "将军们好：&nbsp; \n\n 感谢各位一直以来的支持与反馈，我们于12月3日16：25完成一次在线更新，您重启游戏客户端后即可生效。&nbsp; \n\n   \n\n 本次更新内容如下：&nbsp; \n\n 修复百连招募活动任务完成后无法领取奖励的问题",
+      "weight": 21
     },
     {
       "title": "11月23日19：40在线更新通知",
@@ -193,6 +183,16 @@
       "source_url": "https://mjs.ztgame.com/news/003-1795-0011b-425782.html",
       "summary": "将军们好：&nbsp; \n\n 感谢各位一直以来的支持与反馈，游戏已于11月20日20：30完成一次在线更新，在您重启游戏客户端后即可生效。&nbsp; \n\n   \n\n 本次更新内容如下： \n\n 1.自选身份房间内的推荐玩法&ldquo;楚汉相争&rdquo;替换为&ldquo;龙虎傲苍穹&rdquo;； \n\n 2.修复龚行天罚中，贾南风卜卦弹窗时缺少半身形象的问题。",
       "weight": 16
+    },
+    {
+      "title": "名将杀·武将胜率",
+      "category": "新闻",
+      "publish_date": "2026-12-03",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/https://mjs.ztgame.com/act/wjsl/",
+      "summary": "https://mjs.ztgame.com/act/wjsl/",
+      "weight": 14
     },
     {
       "title": "名将杀50,000,000元创作者激励",
