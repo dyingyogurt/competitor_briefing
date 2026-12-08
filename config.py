@@ -66,6 +66,26 @@ COMPETITORS = [
             {"type": "taptap_news", "app_id": 774226, "per_page": 10},
         ],
     },
+    {
+        "key": "wdtx",
+        "name": "三国志：王道天下",
+        "display_name": "三国志王道天下",
+        "itunes_id": 6758007435,
+        "bilibili_keyword": "三国志王道天下",
+        "taptap_app_id": 824115,
+        "taptap_url": "https://www.taptap.cn/app/824115",
+        "official_news_url": "https://game.bilibili.com/sgz/news/",
+        "activity_sources": [
+            {
+                "type": "biligame_official",
+                "api_base": "https://api.biligame.com/news/list.action",
+                "game_extension_id": 1355,
+                "news_page_url": "https://game.bilibili.com/sgz/news/",
+                "per_page": 10,
+            },
+            {"type": "taptap_news", "app_id": 824115, "per_page": 10},
+        ],
+    },
 ]
 
 # Apple 公开榜单 RSS，max=100

@@ -6,6 +6,7 @@
 解析活动时间、标题和来源链接，用于竞品日报展示。
 """
 
+import html
 import json
 import os
 import re
@@ -63,6 +64,12 @@ _EVENT_TIME_CN_SHORT_DASH_RE = re.compile(
     r"(\d{1,2})月(\d{1,2})日\s*[\-~～]\s*(\d{1,2})月(\d{1,2})日",
     re.S,
 )
+# 单个中文日期：12月24日 / 11月5日10点 / 11月5日10:00
+_EVENT_TIME_CN_SINGLE_RE = re.compile(
+    r"(?:(\d{4})年)?(\d{1,2})月(\d{1,2})日"
+    r"(?:\s*(\d{1,2})(?:[:：](\d{2})|点(半)?))?",
+    re.S,
+)
 
 
 def _cache_path(key):
@@ -93,7 +100,7 @@ def _request_json(url, timeout=20, max_retries=2):
 
 
 def _strip_tags(text):
-    return re.sub(r"<[^>]+>", " ", text).strip()
+    return html.unescape(re.sub(r"<[^>]+>", " ", text)).strip()
 
 
 def _normalize_cn_datetime(year, month, day, hour, minute, second=0):
@@ -108,8 +115,12 @@ def _normalize_cn_datetime(year, month, day, hour, minute, second=0):
     return dt
 
 
-def _parse_event_windows(text, now=None):
-    """从文本中解析所有活动时间窗口，返回 (start, end) 字符串列表。"""
+def _parse_event_windows(text, now=None, include_single=False):
+    """从文本中解析所有活动时间窗口，返回 (start, end) 字符串列表。
+
+    include_single=True 时，会把单个日期（如“12月24日”）也当成一天的活动窗口；
+    官网正文里日期较多，默认关闭，避免把无关日期合并成超长活动周期。
+    """
     if now is None:
         now = _now()
     matches = []
@@ -171,6 +182,19 @@ def _parse_event_windows(text, now=None):
             matches.append((start_dt.strftime("%Y-%m-%d %H:%M:%S"), end_dt.strftime("%Y-%m-%d %H:%M:%S")))
         except Exception:
             pass
+    # 单个中文日期：12月24日 / 11月5日10点 / 11月5日10:00
+    if include_single:
+        for m in _EVENT_TIME_CN_SINGLE_RE.finditer(text):
+            try:
+                year, month, day, hour, minute, half = m.groups()
+                year = int(year) if year else now.year
+                hour = int(hour) if hour else 0
+                minute = int(minute) if minute else (30 if half else 0)
+                start_dt = datetime(year, int(month), int(day), hour, minute, 0, tzinfo=CN_TZ)
+                end_dt = datetime(year, int(month), int(day), 23, 59, 59, tzinfo=CN_TZ)
+                matches.append((start_dt.strftime("%Y-%m-%d %H:%M:%S"), end_dt.strftime("%Y-%m-%d %H:%M:%S")))
+            except Exception:
+                pass
     return matches
 
 
@@ -349,6 +373,94 @@ def _parse_mjs_list_page(source, page, per_page=10, days_back=30):
     return nodes
 
 
+_BILIGAME_TYPE_MAP = {
+    "1": "公告",
+    "2": "资讯",
+    "4": "活动",
+}
+
+
+def _parse_biligame_news(source, days_back=30, max_pages=3):
+    """解析 B 站游戏官网新闻列表（api.biligame.com），返回节点字典。"""
+    api_base = source.get("api_base", "https://api.biligame.com/news/list.action")
+    extension_id = source.get("game_extension_id")
+    if not extension_id:
+        return {}
+    per_page = source.get("per_page", 10)
+    news_page_url = source.get("news_page_url", "https://game.bilibili.com/sgz/news/")
+    now = _now()
+    cutoff = now - timedelta(days=days_back)
+    all_nodes = {}
+
+    for page in range(1, max_pages + 1):
+        params = {
+            "gameExtensionId": extension_id,
+            "positionId": 2,
+            "pageNum": page,
+            "pageSize": per_page,
+            "isNew": 1,
+        }
+        url = f"{api_base}?{urllib.parse.urlencode(params)}"
+        try:
+            data = _request_json(url)
+        except Exception:
+            break
+        items = data.get("data") or []
+        if not items:
+            break
+
+        oldest_pub = now
+        for item in items:
+            title = (item.get("title") or "").strip()
+            if not title:
+                continue
+            raw_content = item.get("content") or ""
+            summary = _strip_tags(raw_content)[:200]
+            publish_date = (item.get("ctime") or "")[:10]
+            if not publish_date:
+                publish_date = now.strftime("%Y-%m-%d")
+            try:
+                pub_dt = datetime.strptime(publish_date, "%Y-%m-%d").replace(tzinfo=CN_TZ)
+            except Exception:
+                pub_dt = now
+            if pub_dt < oldest_pub:
+                oldest_pub = pub_dt
+
+            # 标题优先；标题里没有时间窗口时，从正文开头找（限制长度，避免无关日期）
+            windows = _parse_event_windows(title, now=now, include_single=True)
+            if not windows and raw_content:
+                windows = _parse_event_windows(
+                    _strip_tags(raw_content)[:500], now=now, include_single=True
+                )
+            event_start, event_end = _merge_windows(windows)
+
+            type_id = str(item.get("typeId", ""))
+            category = _BILIGAME_TYPE_MAP.get(type_id, "资讯")
+            if windows:
+                category = "活动"
+
+            news_id = item.get("id")
+            if news_id:
+                source_url = f"{news_page_url.rstrip('/')}/?news_detail_id={news_id}"
+            else:
+                source_url = news_page_url
+
+            all_nodes[source_url] = {
+                "title": title,
+                "category": category,
+                "publish_date": publish_date,
+                "event_start": event_start,
+                "event_end": event_end,
+                "source_url": source_url,
+                "summary": summary,
+            }
+
+        if oldest_pub < cutoff:
+            break
+
+    return all_nodes
+
+
 def _parse_taptap_apk(source, days_back=30, max_pages=3):
     """解析 TapTap APK 更新日志，作为版本/公告节点来源。"""
     app_id = source.get("app_id")
@@ -389,7 +501,10 @@ def _parse_taptap_apk(source, days_back=30, max_pages=3):
             if "\ufffd" in summary:
                 summary = ""
             source_url = f"https://www.taptap.cn/app/{app_id}"
-            windows = _parse_event_windows(raw_text, now=now) if raw_text else []
+            windows = (
+                _parse_event_windows(raw_text[:800], now=now, include_single=True)
+                if raw_text else []
+            )
             event_start, event_end = _merge_windows(windows)
             node = {
                 "title": title,
@@ -442,10 +557,25 @@ def _parse_taptap_news(source, days_back=30, max_pages=3):
     for default_section, items in sections:
         for item in items:
             label = item.get("label_type", default_section)
+            if label == "gift":
+                # 礼包码不是活动节点，跳过，避免出现无标题的“TapTap 官方活动”
+                continue
             moment = item.get("moment_v2") or {}
             topic = moment.get("topic") or {}
-            title = topic.get("title", "").strip()
-            summary = topic.get("summary", "").strip()
+            activity = item.get("activity") or {}
+            lottery = item.get("lottery") or {}
+
+            title = (
+                topic.get("title")
+                or activity.get("title")
+                or lottery.get("title")
+                or ""
+            ).strip()
+            summary = (topic.get("summary") or "").strip()
+            if not summary and lottery:
+                awards = lottery.get("awards") or []
+                summary = "抽奖：" + "、".join(awards[:3]) if awards else ""
+
             created_ts = moment.get("created_time") or moment.get("publish_time")
             try:
                 pub_dt = datetime.fromtimestamp(created_ts, CN_TZ) if created_ts else now
@@ -454,8 +584,11 @@ def _parse_taptap_news(source, days_back=30, max_pages=3):
             publish_date = pub_dt.strftime("%Y-%m-%d")
             if pub_dt < cutoff:
                 continue
+
             if not title:
                 title = (item.get("check_in") or {}).get("title", "").strip()
+            if not title:
+                title = "TapTap 官方活动"
             if not summary:
                 summary = title
 
@@ -475,7 +608,10 @@ def _parse_taptap_news(source, days_back=30, max_pages=3):
                 except Exception:
                     pass
             if not event_start or not event_end:
-                windows = _parse_event_windows(summary, now=now) if summary else []
+                windows = (
+                    _parse_event_windows(summary, now=now, include_single=True)
+                    if summary else []
+                )
                 es, ee = _merge_windows(windows)
                 if not event_start and es:
                     event_start = es
@@ -485,10 +621,18 @@ def _parse_taptap_news(source, days_back=30, max_pages=3):
             moment_id = moment.get("id_str", "")
             if moment_id:
                 source_url = f"https://www.taptap.cn/moment/{moment_id}"
+            elif lottery.get("moment_id"):
+                source_url = f"https://www.taptap.cn/moment/{lottery['moment_id']}"
             else:
-                source_url = f"https://www.taptap.cn/app/{app_id}"
+                web_url = item.get("web_url") or activity.get("web_url") or ""
+                if web_url.startswith("/"):
+                    source_url = f"https://www.taptap.cn{web_url}"
+                elif web_url:
+                    source_url = web_url
+                else:
+                    source_url = f"https://www.taptap.cn/app/{app_id}"
 
-            if label in ("activity", "check_in") or (st and et):
+            if label in ("activity", "check_in", "lottery") or (st and et):
                 category = "活动"
             elif label == "announcement":
                 category = "公告"
@@ -557,6 +701,7 @@ def collect_activity_nodes(competitor_key, sources, days_back=30, max_pages=2):
     sources 示例：
         [{"type": "sgs_official", "base_url": "https://x.sanguosha.com/news"}]
         [{"type": "mjs_official", "api_base": "https://ucmsv2api.ztgame.com/api/news/list", "site": "mjs"}]
+        [{"type": "biligame_official", "api_base": "https://api.biligame.com/news/list.action", "game_extension_id": 1355}]
         [{"type": "taptap_apk", "app_id": 6985}]
         [{"type": "taptap_news", "app_id": 6985}]
     """
@@ -572,6 +717,8 @@ def collect_activity_nodes(competitor_key, sources, days_back=30, max_pages=2):
         source_type = source.get("type", "sgs_official")
         if source_type == "mjs_official":
             nodes = _collect_mjs_nodes(source, days_back=days_back, max_pages=max_pages)
+        elif source_type == "biligame_official":
+            nodes = _parse_biligame_news(source, days_back=days_back, max_pages=max_pages)
         elif source_type == "taptap_apk":
             has_taptap_apk = True
             nodes = _parse_taptap_apk(source, days_back=days_back, max_pages=max_pages)
