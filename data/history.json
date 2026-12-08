@@ -11482,13 +11482,13 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 2.64677,
-      "review_avg_rating": 1.62,
+      "review_avg_rating": 1.36,
       "review_count": 50,
       "bilibili_sentiment": {
-        "positive": 220,
-        "negative": 156,
-        "neutral": 349,
-        "mixed": 155
+        "positive": 222,
+        "negative": 158,
+        "neutral": 350,
+        "mixed": 157
       },
       "bilibili_comment_count": 30,
       "taptap_rating": 3.4,
@@ -11504,17 +11504,17 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.46983,
-      "review_avg_rating": 3.75,
-      "review_count": 4,
+      "review_avg_rating": 3.46,
+      "review_count": 50,
       "bilibili_sentiment": {
         "positive": 31,
         "negative": 20,
-        "neutral": 95,
+        "neutral": 98,
         "mixed": 16
       },
-      "bilibili_comment_count": 23,
+      "bilibili_comment_count": 24,
       "taptap_rating": 8.2,
-      "taptap_review_count": 6373
+      "taptap_review_count": 6375
     },
     "yxs": {
       "name": "英雄杀",
@@ -11526,13 +11526,13 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 3.3322,
-      "review_avg_rating": 1.42,
-      "review_count": 50,
+      "review_avg_rating": 4.0,
+      "review_count": 4,
       "bilibili_sentiment": {
-        "positive": 10,
+        "positive": 19,
         "negative": 5,
-        "neutral": 25,
-        "mixed": 0
+        "neutral": 20,
+        "mixed": 2
       },
       "bilibili_comment_count": 22,
       "taptap_rating": 3.8,
@@ -11551,14 +11551,14 @@
       "review_avg_rating": 4.5,
       "review_count": 4,
       "bilibili_sentiment": {
-        "positive": 528,
-        "negative": 93,
-        "neutral": 42,
-        "mixed": 47
+        "positive": 597,
+        "negative": 91,
+        "neutral": 43,
+        "mixed": 51
       },
       "bilibili_comment_count": 27,
       "taptap_rating": 7.9,
-      "taptap_review_count": 1832
+      "taptap_review_count": 1831
     },
     "wdtx": {
       "name": "三国志王道天下",
@@ -11580,7 +11580,7 @@
       },
       "bilibili_comment_count": 0,
       "taptap_rating": 8.3,
-      "taptap_review_count": 991
+      "taptap_review_count": 993
     }
   }
 }

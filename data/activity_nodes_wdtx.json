@@ -1,7 +1,7 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-08 17:02:11",
+  "generated_at": "2026-12-08 19:32:38",
   "days_back": 30,
   "nodes": [
     {
@@ -65,6 +65,16 @@
       "weight": 71
     },
     {
+      "title": "致主公的一封信 | 终极一役落幕，12月24日，公测见！",
+      "category": "活动",
+      "publish_date": "2026-12-08",
+      "event_start": "2026-12-24 00:00:00",
+      "event_end": "2026-12-24 23:59:59",
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18690",
+      "summary": "主公们好，我是《三国志：王道天下》主策划灵均。\r\n \r\n终极测试结束了。\r\n关服前的最后一天，项目组很多同事没...",
+      "weight": 64
+    },
+    {
       "title": "备战12月24日公测，参与【同盟集结】活动，瓜分50万现金军费！",
       "category": "活动",
       "publish_date": "2026-11-15",
@@ -83,6 +93,26 @@
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18594",
       "summary": "​​五年。从第一行代码到今天这块沙盘，我们只做了一件事：把《三国志：王道天下》往它该有的样子上做。\r\nSLG 该有的样子...",
       "weight": 49
+    },
+    {
+      "title": "《我们的三国，正在发生》第二期丨公测集结，兄弟齐心，再赴沙场",
+      "category": "活动",
+      "publish_date": "2026-12-08",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18691",
+      "summary": "“老朋友，我们不怕输。只要大家还在，就能再赢一次。”\r\n一场战役的胜负，不只看队伍强不强，也取决...",
+      "weight": 46
+    },
+    {
+      "title": "《我们的三国，正在发生》丨若有战，召必回：七年盟主带兄弟备战公测",
+      "category": "活动",
+      "publish_date": "2026-12-08",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18689",
+      "summary": "“老朋友，等你归队。这一次，我们舒舒服服地再并肩久一点。”\r\n \r\n对许多SLG玩家来...",
+      "weight": 46
     },
     {
       "title": "《我们的三国，正在发生》玩家同盟纪录片即将上线丨盟心共铸王道，情义共赴今朝",
