@@ -312,8 +312,10 @@ def _parse_list_page(category_slug, page, base_url=BASE_URL):
         intro = intro_match.group(1) if intro_match else ""
         summary = _strip_tags(intro)[:200]
 
-        # 活动时间
-        windows = _parse_event_windows(intro)
+        # 活动时间：优先从标题解析，避免正文里的无关日期把周期拉得过长
+        now = _now()
+        title_windows = _parse_event_windows(title, now=now, include_single=True)
+        windows = title_windows if title_windows else _parse_event_windows(intro, now=now)
         event_start, event_end = _merge_windows(windows)
 
         results.append({
