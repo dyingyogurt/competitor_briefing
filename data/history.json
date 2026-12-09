@@ -11597,12 +11597,12 @@
       "review_avg_rating": 1.49,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 121,
-        "negative": 193,
-        "neutral": 246,
+        "positive": 119,
+        "negative": 194,
+        "neutral": 243,
         "mixed": 8
       },
-      "bilibili_comment_count": 30,
+      "bilibili_comment_count": 27,
       "taptap_rating": 3.4,
       "taptap_review_count": 6428
     },
@@ -11641,7 +11641,7 @@
       "review_avg_rating": 1.4,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 47,
+        "positive": 48,
         "negative": 9,
         "neutral": 114,
         "mixed": 5
