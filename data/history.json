@@ -11597,14 +11597,14 @@
       "review_avg_rating": 1.49,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 119,
-        "negative": 194,
-        "neutral": 243,
-        "mixed": 8
+        "positive": 92,
+        "negative": 272,
+        "neutral": 303,
+        "mixed": 9
       },
-      "bilibili_comment_count": 27,
+      "bilibili_comment_count": 30,
       "taptap_rating": 3.4,
-      "taptap_review_count": 6428
+      "taptap_review_count": 6430
     },
     "mjs": {
       "name": "名将杀",
@@ -11619,14 +11619,14 @@
       "review_avg_rating": 2.98,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 65,
-        "negative": 11,
-        "neutral": 77,
-        "mixed": 11
+        "positive": 64,
+        "negative": 20,
+        "neutral": 88,
+        "mixed": 3
       },
-      "bilibili_comment_count": 21,
+      "bilibili_comment_count": 27,
       "taptap_rating": 8.2,
-      "taptap_review_count": 6377
+      "taptap_review_count": 6378
     },
     "yxs": {
       "name": "英雄杀",
@@ -11641,12 +11641,12 @@
       "review_avg_rating": 1.4,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 48,
-        "negative": 9,
-        "neutral": 114,
-        "mixed": 5
+        "positive": 13,
+        "negative": 2,
+        "neutral": 59,
+        "mixed": 0
       },
-      "bilibili_comment_count": 26,
+      "bilibili_comment_count": 27,
       "taptap_rating": 3.8,
       "taptap_review_count": 2033
     },
@@ -11660,15 +11660,15 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.28648,
-      "review_avg_rating": 2.75,
+      "review_avg_rating": 2.71,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 1,
-        "negative": 1,
-        "neutral": 335,
-        "mixed": 0
+        "positive": 691,
+        "negative": 22,
+        "neutral": 60,
+        "mixed": 10
       },
-      "bilibili_comment_count": 15,
+      "bilibili_comment_count": 25,
       "taptap_rating": 7.9,
       "taptap_review_count": 1831
     },
@@ -11685,14 +11685,14 @@
       "review_avg_rating": null,
       "review_count": 0,
       "bilibili_sentiment": {
-        "positive": 25,
+        "positive": 41,
         "negative": 9,
-        "neutral": 26,
-        "mixed": 7
+        "neutral": 80,
+        "mixed": 9
       },
       "bilibili_comment_count": 24,
       "taptap_rating": 8.3,
-      "taptap_review_count": 994
+      "taptap_review_count": 986
     }
   }
 }
