@@ -5,12 +5,14 @@
 
 import json
 import re
+import time
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone, timedelta
 from collections import Counter
 from html.parser import HTMLParser
 from config import COMPETITORS, CHART_FEEDS, REVIEW_PAGES
+from history import load_history
 from sentiment_collector import collect_bilibili_sentiment
 from taptap_collector import collect_taptap
 from activity_collector import collect_activity_nodes
@@ -23,13 +25,22 @@ USER_AGENT = (
 CN_TZ = timezone(timedelta(hours=8))
 
 
-def _request_json(url, timeout=20):
+def _request_json(url, timeout=20, max_retries=1):
+    """请求 JSON，失败时短暂重试，降低 App Store 偶发超时的影响。"""
     req = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
         "Accept": "application/json, */*",
     })
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8", "ignore"))
+    last_err = None
+    for attempt in range(max_retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8", "ignore"))
+        except Exception as e:
+            last_err = e
+            if attempt < max_retries:
+                time.sleep(1.5 * (attempt + 1))
+    raise last_err
 
 
 class AppStorePageReviewParser(HTMLParser):
@@ -168,9 +179,22 @@ def _fetch_app_page_reviews(itunes_id):
 
 def fetch_app_details(itunes_id):
     """通过 iTunes Lookup API 获取版本、更新说明、开发商、评分等。"""
-    url = f"https://itunes.apple.com/cn/lookup?id={itunes_id}&country=CN"
+    urls = [
+        f"https://itunes.apple.com/cn/lookup?id={itunes_id}&country=CN",
+        f"https://itunes.apple.com/lookup?id={itunes_id}&country=CN",
+    ]
+    data = None
+    last_err = None
+    for url in urls:
+        try:
+            data = _request_json(url, timeout=25, max_retries=1)
+            break
+        except Exception as e:
+            last_err = e
+    if data is None:
+        return {"error": f"iTunes API 请求失败: {type(last_err).__name__}: {last_err}"}
+
     try:
-        data = _request_json(url)
         results = data.get("results", [])
         if not results:
             return {"error": "iTunes 未返回结果"}
@@ -326,6 +350,30 @@ def load_manual_overrides(path="manual_overrides.json"):
         return {}
 
 
+def _fallback_app_store_details(comp, itunes_id, error):
+    """App Store 接口失败时，用最近一次历史快照兜底，保证日报主体仍能展示。"""
+    history = load_history()
+    for date in sorted(history.keys(), reverse=True):
+        snap = (history.get(date) or {}).get(comp["key"]) or {}
+        version = snap.get("version")
+        if not version:
+            continue
+        return {
+            "track_name": comp.get("name", ""),
+            "version": version,
+            "release_date": "",
+            "release_notes": "",
+            "seller": "",
+            "app_url": f"https://apps.apple.com/cn/app/id{itunes_id}",
+            "genres": [],
+            "rating": snap.get("app_store_rating"),
+            "rating_count": None,
+            "stale": True,
+            "fallback_note": f"App Store 实时接口请求失败（{error}），版本信息沿用 {date} 的快照。",
+        }
+    return {"error": error}
+
+
 def collect_all():
     """采集所有竞品数据并返回结构化字典。"""
     manual = load_manual_overrides()
@@ -335,6 +383,8 @@ def collect_all():
     for comp in COMPETITORS:
         itunes_id = comp["itunes_id"]
         details = fetch_app_details(itunes_id)
+        if "error" in details:
+            details = _fallback_app_store_details(comp, itunes_id, details["error"])
         ranks = fetch_chart_rank(itunes_id)
         reviews = fetch_reviews(itunes_id, pages=REVIEW_PAGES)
 

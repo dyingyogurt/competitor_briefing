@@ -74,7 +74,9 @@ def _render_competitor(item, idx):
     if "error" in store:
         lines.append(f"⚠️ App Store 数据异常：{store['error']}")
         lines.append("")
-        return "\n".join(lines)
+    elif store.get("fallback_note"):
+        lines.append(f"> ⚠️ {store['fallback_note']}")
+        lines.append("")
 
     # 版本信息
     lines.append("### 📦 版本更新")
@@ -1268,18 +1270,19 @@ def _render_competitor_html(item, idx, history=None):
     trend = _trend_data_for_key(item.get("key", ""), history, current_item=item)
     trend_html = _trend_section_html(trend, item.get("key", ""))
 
+    store_notice_html = ""
     if "error" in store:
-        return f"""
-        <section class="competitor">
-            <div class="competitor-header">
-                <div class="competitor-rank">{idx}</div>
-                <h2>{name} <span class="subtitle">{full}</span></h2>
-            </div>
-            <div class="error-card">
-                <span class="error-icon">⚠️</span>
-                <span>App Store 数据异常：{store['error']}</span>
-            </div>
-        </section>
+        store_notice_html = f"""
+        <div class="error-card">
+            <span class="error-icon">⚠️</span>
+            <span>App Store 数据异常：{html.escape(str(store['error']))}</span>
+        </div>
+        """
+    elif store.get("fallback_note"):
+        store_notice_html = f"""
+        <div class="notice">
+            <p>⚠️ {html.escape(store['fallback_note'])}</p>
+        </div>
         """
 
     # 榜单卡片
@@ -1479,6 +1482,8 @@ def _render_competitor_html(item, idx, history=None):
                 <div class="subtitle">上次更新：{release_date}</div>
             </div>
         </div>
+
+        {store_notice_html}
 
         <div class="{insight_class}">
             <span class="insight-icon">💡</span>
