@@ -182,17 +182,29 @@ def fetch_app_details(itunes_id):
     urls = [
         f"https://itunes.apple.com/cn/lookup?id={itunes_id}&country=CN",
         f"https://itunes.apple.com/lookup?id={itunes_id}&country=CN",
+        f"https://itunes.apple.com/cn/lookup?id={itunes_id}&country=CN&entity=software",
+        f"https://itunes.apple.com/lookup?id={itunes_id}&country=CN&entity=software",
     ]
     data = None
-    last_err = None
-    for url in urls:
-        try:
-            data = _request_json(url, timeout=25, max_retries=1)
+    last_err_text = "iTunes 未返回结果"
+    # Apple 有时会短暂返回空 results，遇到空结果也要换地址/重试
+    for attempt in range(2):
+        for url in urls:
+            try:
+                candidate = _request_json(url, timeout=25, max_retries=1)
+            except Exception as e:
+                last_err_text = f"{type(e).__name__}: {e}"
+                continue
+            if candidate.get("results"):
+                data = candidate
+                break
+            last_err_text = "iTunes 未返回结果"
+        if data is not None:
             break
-        except Exception as e:
-            last_err = e
+        if attempt == 0:
+            time.sleep(1.5)
     if data is None:
-        return {"error": f"iTunes API 请求失败: {type(last_err).__name__}: {last_err}"}
+        return {"error": f"iTunes API 请求失败: {last_err_text}"}
 
     try:
         results = data.get("results", [])
