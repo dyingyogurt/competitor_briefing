@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-10 22:58:46",
+  "generated_at": "2026-12-12 00:00:06",
   "days_back": 30,
   "nodes": [
     {
       "title": "预约《三国志：王道天下》赢iPhone Duo折叠屏手机等海量福利！",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-10-25 12:00:00",
       "event_end": "2026-12-31 23:59:00",
       "source_url": "https://www.taptap.cn/poster/NJb0P2KNdetk?utm_content=aid2218",
@@ -17,7 +17,7 @@
     {
       "title": "12月24日公测上线！晒“同盟备战海报”",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-11-14 19:48:26",
       "event_end": "2026-12-17 19:41:00",
       "source_url": "https://www.taptap.cn/moment/870754734439401038",
@@ -27,7 +27,7 @@
     {
       "title": "参与同盟答题挑战，赢京东卡等好礼",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-11-21 18:01:48",
       "event_end": "2026-12-24 17:50:00",
       "source_url": "https://www.taptap.cn/moment/873264614719095963",
@@ -37,7 +37,7 @@
     {
       "title": "《三国志：王道天下》试玩会招募，评论抽奖",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-12-01 19:23:18",
       "event_end": "2026-12-13 23:59:00",
       "source_url": "https://www.taptap.cn/moment/876909000472397207",
@@ -47,7 +47,7 @@
     {
       "title": "试玩共创会即将开启！参与赢好礼",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-12-03 12:00:00",
       "event_end": "2026-12-13 23:59:00",
       "source_url": "https://www.taptap.cn/moment/877203023250590472",
@@ -57,7 +57,7 @@
     {
       "title": "五位王道精神推荐官即将登场",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-12-06 18:00:00",
       "event_end": "2026-12-15 18:00:00",
       "source_url": "https://www.taptap.cn/moment/878694869013368448",
@@ -67,22 +67,12 @@
     {
       "title": "王道精神，各有所长｜哪一种与你更契合？",
       "category": "活动",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-12",
       "event_start": "2026-12-10 18:21:54",
       "event_end": "2026-12-20 18:00:00",
       "source_url": "https://www.taptap.cn/moment/880155041820837016",
       "summary": "抽奖：150元京东卡×1、50元京东卡×1、《三国志：王道天下》鼠标垫×1",
       "weight": 71
-    },
-    {
-      "title": "致主公的一封信 | 终极一役落幕，12月24日，公测见！",
-      "category": "活动",
-      "publish_date": "2026-12-08",
-      "event_start": "2026-12-24 00:00:00",
-      "event_end": "2026-12-24 23:59:59",
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18690",
-      "summary": "主公们好，我是《三国志：王道天下》主策划灵均。\r\n \r\n终极测试结束了。\r\n关服前的最后一天，项目组很多同事没...",
-      "weight": 59
     },
     {
       "title": "备战12月24日公测，参与【同盟集结】活动，瓜分50万现金军费！",
@@ -93,6 +83,16 @@
       "source_url": "https://www.taptap.cn/moment/871107652275406725",
       "summary": "12月24日，《三国志：王道天下》正式公测！\n预约游戏S1赛季最高免费获得18888黄金＋220抽，公测即送双橙将孙坚、乐进。终身免费月卡，每天上线领80金，永久有效！\n除此之外，游戏外我们还上线了【同盟集结】活动，点击下方活动链接立即加入或创建备战盟，邀请兄弟备战12月24日公测。集结成员达到指定人数，即可解锁引荐信，获得抽卡次数；还有机会参与瓜分50万现金军费，赢取专属头像框！\n↓↓戳下方小程",
       "weight": 56
+    },
+    {
+      "title": "致主公的一封信 | 终极一役落幕，12月24日，公测见！",
+      "category": "活动",
+      "publish_date": "2026-12-08",
+      "event_start": "2026-12-24 00:00:00",
+      "event_end": "2026-12-24 23:59:59",
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18690",
+      "summary": "主公们好，我是《三国志：王道天下》主策划灵均。\r\n \r\n终极测试结束了。\r\n关服前的最后一天，项目组很多同事没...",
+      "weight": 54
     },
     {
       "title": "12月24日，王道启，群雄入局！",
@@ -112,7 +112,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18691",
       "summary": "“老朋友，我们不怕输。只要大家还在，就能再赢一次。”\r\n一场战役的胜负，不只看队伍强不强，也取决...",
-      "weight": 41
+      "weight": 36
     },
     {
       "title": "《我们的三国，正在发生》丨若有战，召必回：七年盟主带兄弟备战公测",
@@ -122,7 +122,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18689",
       "summary": "“老朋友，等你归队。这一次，我们舒舒服服地再并肩久一点。”\r\n \r\n对许多SLG玩家来...",
-      "weight": 41
+      "weight": 36
     },
     {
       "title": "《我们的三国，正在发生》玩家同盟纪录片即将上线丨盟心共铸王道，情义共赴今朝",
