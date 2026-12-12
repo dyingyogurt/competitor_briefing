@@ -11817,18 +11817,18 @@
         "iOS 游戏畅销榜": null,
         "iOS 游戏免费榜": null
       },
-      "app_store_rating": 2.64883,
-      "review_avg_rating": 4.75,
-      "review_count": 4,
+      "app_store_rating": 2.64904,
+      "review_avg_rating": 1.49,
+      "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 407,
-        "negative": 448,
-        "neutral": 326,
-        "mixed": 104
+        "positive": 626,
+        "negative": 198,
+        "neutral": 275,
+        "mixed": 115
       },
       "bilibili_comment_count": 30,
       "taptap_rating": 3.4,
-      "taptap_review_count": 6435
+      "taptap_review_count": 6438
     },
     "mjs": {
       "name": "名将杀",
@@ -11840,17 +11840,17 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.46889,
-      "review_avg_rating": 2.5,
-      "review_count": 50,
+      "review_avg_rating": 2.98,
+      "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 49,
-        "negative": 31,
-        "neutral": 210,
-        "mixed": 24
+        "positive": 23,
+        "negative": 42,
+        "neutral": 83,
+        "mixed": 14
       },
-      "bilibili_comment_count": 28,
+      "bilibili_comment_count": 26,
       "taptap_rating": 8.2,
-      "taptap_review_count": 6401
+      "taptap_review_count": 6407
     },
     "yxs": {
       "name": "英雄杀",
@@ -11861,16 +11861,16 @@
         "iOS 游戏畅销榜": null,
         "iOS 游戏免费榜": null
       },
-      "app_store_rating": 3.3318,
+      "app_store_rating": 3.33172,
       "review_avg_rating": 1.4,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 2,
-        "negative": 3,
-        "neutral": 29,
+        "positive": 9,
+        "negative": 1,
+        "neutral": 24,
         "mixed": 0
       },
-      "bilibili_comment_count": 24,
+      "bilibili_comment_count": 25,
       "taptap_rating": 3.8,
       "taptap_review_count": 2034
     },
@@ -11884,17 +11884,17 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.28408,
-      "review_avg_rating": 4.5,
-      "review_count": 4,
+      "review_avg_rating": 2.73,
+      "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 12,
-        "negative": 10,
-        "neutral": 277,
-        "mixed": 10
+        "positive": 1,
+        "negative": 27,
+        "neutral": 939,
+        "mixed": 1
       },
-      "bilibili_comment_count": 25,
+      "bilibili_comment_count": 22,
       "taptap_rating": 7.9,
-      "taptap_review_count": 1832
+      "taptap_review_count": 1830
     },
     "wdtx": {
       "name": "三国志王道天下",
@@ -11909,14 +11909,14 @@
       "review_avg_rating": null,
       "review_count": 0,
       "bilibili_sentiment": {
-        "positive": 1,
-        "negative": 13,
-        "neutral": 152,
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0,
         "mixed": 0
       },
-      "bilibili_comment_count": 24,
+      "bilibili_comment_count": 0,
       "taptap_rating": 8.2,
-      "taptap_review_count": 949
+      "taptap_review_count": 934
     }
   }
 }

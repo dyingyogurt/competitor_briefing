@@ -1,7 +1,7 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-12 00:00:06",
+  "generated_at": "2026-12-12 23:26:44",
   "days_back": 30,
   "nodes": [
     {
@@ -105,6 +105,26 @@
       "weight": 49
     },
     {
+      "title": "《我们的三国，正在发生》第四期丨百人破阵，六载同袍情未改，一路坚守终定鼎",
+      "category": "活动",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18719",
+      "summary": "“我就希望，选择一个以弱胜强的局面去玩。这样赢，才有成就感。”\r\n在《三国志：王道天下》的战场上...",
+      "weight": 46
+    },
+    {
+      "title": "《我们的三国，正在发生》第三期丨少年入局，身在校园，心游天下，自有一番天地",
+      "category": "活动",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18718",
+      "summary": "“等到公测了，怎么也得战斗爽一波。”\r\n从年轻玩家到久经沙场的老将，不同年龄的人，都能在SLG中...",
+      "weight": 46
+    },
+    {
       "title": "《我们的三国，正在发生》第二期丨公测集结，兄弟齐心，再赴沙场",
       "category": "活动",
       "publish_date": "2026-12-08",
@@ -143,6 +163,56 @@
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18583",
       "summary": "《三国志：王道天下》定档品鉴会，将于本周六（11月14日）在广州举行！\r\n从3月的【桃园测试】到【终极测试】，八个月...",
       "weight": 26
+    },
+    {
+      "title": "吴晓波邀你入局｜一城一池皆有取舍，进退之间自有王道",
+      "category": "资讯",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18724",
+      "summary": "在吴晓波笔下，商业世界的起伏，往往与一次次的抉择息息相关。\r\n他曾受邀撰写《腾讯传》《茅台传》，写《激荡三十年》《大败局...",
+      "weight": 24
+    },
+    {
+      "title": "安森垚邀你入局｜观山川之势，寻制胜之道",
+      "category": "资讯",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18723",
+      "summary": "从历史中的山川关隘，到地图上的行军路线，安森垚总能透过地势的起伏，看到故事背后的另一番天地。\r\n作为地理历史科普博主，他...",
+      "weight": 24
+    },
+    {
+      "title": "付鹏邀你入局｜选适合自己的路，赴属于自己的三国",
+      "category": "资讯",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18722",
+      "summary": "面对一个选择，付鹏习惯先想清楚：自己想要什么，愿意投入多少，又能从中获得什么。\r\n作为宏观经济学家，他长期关注着人们在不...",
+      "weight": 24
+    },
+    {
+      "title": "李晓峰邀你入局｜观战局之变，寻破局之机",
+      "category": "资讯",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18721",
+      "summary": "SKY李晓峰曾多次在电竞世界赛场上夺冠，经历过无数瞬息万变的对局。作为一名职业选手，他深知胜负不只取决于双方实力，更取决...",
+      "weight": 24
+    },
+    {
+      "title": "六神磊磊邀你入局｜不争一人之强，方见王道",
+      "category": "资讯",
+      "publish_date": "2026-12-12",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18720",
+      "summary": "从武侠世界里的江湖人物，到三国战场上的英雄豪杰，六神磊磊总能从熟悉的故事里，读出人物抉择背后的谋划与布局。\r\n ...",
+      "weight": 24
     }
   ]
 }
