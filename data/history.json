@@ -12154,17 +12154,17 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 2.64997,
-      "review_avg_rating": 1.57,
-      "review_count": 100,
+      "review_avg_rating": 4.75,
+      "review_count": 4,
       "bilibili_sentiment": {
-        "positive": 251,
-        "negative": 114,
-        "neutral": 237,
-        "mixed": 11
+        "positive": 170,
+        "negative": 121,
+        "neutral": 228,
+        "mixed": 12
       },
       "bilibili_comment_count": 30,
       "taptap_rating": 3.3,
-      "taptap_review_count": 6460
+      "taptap_review_count": 6463
     },
     "mjs": {
       "name": "名将杀",
@@ -12176,17 +12176,17 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.46881,
-      "review_avg_rating": 3.02,
-      "review_count": 100,
+      "review_avg_rating": 3.75,
+      "review_count": 4,
       "bilibili_sentiment": {
-        "positive": 46,
-        "negative": 24,
-        "neutral": 35,
-        "mixed": 21
+        "positive": 77,
+        "negative": 32,
+        "neutral": 30,
+        "mixed": 29
       },
-      "bilibili_comment_count": 30,
+      "bilibili_comment_count": 26,
       "taptap_rating": 8.2,
-      "taptap_review_count": 6421
+      "taptap_review_count": 6418
     },
     "yxs": {
       "name": "英雄杀",
@@ -12198,15 +12198,15 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 3.33184,
-      "review_avg_rating": 1.4,
-      "review_count": 100,
+      "review_avg_rating": 4.0,
+      "review_count": 4,
       "bilibili_sentiment": {
-        "positive": 9,
+        "positive": 7,
         "negative": 2,
-        "neutral": 36,
+        "neutral": 52,
         "mixed": 1
       },
-      "bilibili_comment_count": 28,
+      "bilibili_comment_count": 26,
       "taptap_rating": 3.8,
       "taptap_review_count": 2034
     },
@@ -12220,15 +12220,15 @@
         "iOS 游戏免费榜": null
       },
       "app_store_rating": 4.28263,
-      "review_avg_rating": 2.73,
+      "review_avg_rating": 2.77,
       "review_count": 100,
       "bilibili_sentiment": {
-        "positive": 18,
+        "positive": 725,
         "negative": 18,
-        "neutral": 82,
-        "mixed": 0
+        "neutral": 85,
+        "mixed": 1
       },
-      "bilibili_comment_count": 25,
+      "bilibili_comment_count": 30,
       "taptap_rating": 7.9,
       "taptap_review_count": 1831
     },
@@ -12245,14 +12245,14 @@
       "review_avg_rating": null,
       "review_count": 0,
       "bilibili_sentiment": {
-        "positive": 26,
-        "negative": 5,
-        "neutral": 1023,
-        "mixed": 5
+        "positive": 48,
+        "negative": 8,
+        "neutral": 19,
+        "mixed": 3
       },
-      "bilibili_comment_count": 19,
+      "bilibili_comment_count": 29,
       "taptap_rating": 8.2,
-      "taptap_review_count": 943
+      "taptap_review_count": 942
     }
   }
 }
