@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "mjs",
-  "generated_at": "2026-12-16 20:00:26",
+  "generated_at": "2026-12-17 14:49:14",
   "days_back": 30,
   "nodes": [
     {
       "title": "12月签到送好礼",
       "category": "活动",
-      "publish_date": "2026-12-16",
+      "publish_date": "2026-12-17",
       "event_start": "2026-12-01 00:00:00",
       "event_end": "2027-01-01 23:59:59",
       "source_url": "https://www.taptap.cn/events/game-sign/wuqqqceb",
@@ -23,6 +23,26 @@
       "source_url": "https://mjs.ztgame.com/news/000-1796-00122-267830.html",
       "summary": "五千万奖池等你来分！《名将杀》第十六期创作者活动正式开启，限定手牌皮肤「鹏程万里」上新！ \n\n   \n\n 新人激励全面加码！小白无门槛参与，首次投稿5条必得50元，单条播放达标还能再赚100+元！ \n\n 现金奖池全面升级！告别排名内卷，参与越多，赚得越多，数据达标直接拿钱，上不封顶！ \n\n 创作者晋升体系上线！奖金、权益层层加码，最高晋升「名将共创人」，直接解锁万元级月度收益与官方直连反馈、武将共",
       "weight": 56
+    },
+    {
+      "title": "周年回顾！翻开你的周年回忆相册",
+      "category": "活动",
+      "publish_date": "2026-12-16",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/https://mjs.ztgame.com/act/znhg/#/",
+      "summary": "https://mjs.ztgame.com/act/znhg/#/",
+      "weight": 46
+    },
+    {
+      "title": "乾坤阁常见问题说明",
+      "category": "公告",
+      "publish_date": "2026-12-16",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/000-1797-0012c-424689.html",
+      "summary": "亲爱的将军： \n\n 为帮助您更好地了解周年新系统【乾坤阁】，我们整理了以下常见问题及说明。若您在游戏过程中遇到其他疑问，欢迎通过游戏内客服渠道与我们联系。 \n\n   \n\n 系统介绍 \n\n  Q：什么是乾坤阁？  \n\n A：乾坤阁是记录您账号收藏与养成成果的系统。您在游戏内获得的武将、皮肤、牌桌背景、手牌、按钮风格、形象、边框、武将饰品、伙伴、大表情和短语等内容，都将在阁中汇总展示。收藏越丰富，阁府",
+      "weight": 31
     },
     {
       "title": "12月17日05：00停服更新预告",
@@ -75,36 +95,6 @@
       "weight": 24
     },
     {
-      "title": "周年庆典！上线领周年限定皮肤！",
-      "category": "新闻",
-      "publish_date": "2026-12-15",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/003-1797-00127-320864.html",
-      "summary": "",
-      "weight": 23
-    },
-    {
-      "title": "12月10日05：00停服更新预告",
-      "category": "公告",
-      "publish_date": "2026-12-09",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/002-1796-00124-812691.html",
-      "summary": "将军们好： \n\n 以下为12月10日停服更新内容，请查收哈~停服时间为上午05：00-07：00。感谢您对《名将杀》的持续支持，抱歉影响将军的游戏体验，停服结束后我们会邮件给将军们发放补偿。 \n\n   \n\n  【新增武将】  \n\n 王弘 \n\n ——4体力 5手牌上限 刘宋 稀有 \n\n 琅琊王氏：士族。每轮开始时，你查看士族牌堆顶的5张牌，并且选择获得其中2张牌。 \n\n （士族：游戏开始时，将牌堆顶",
-      "weight": 21
-    },
-    {
-      "title": "12月3日05：00停服更新预告",
-      "category": "公告",
-      "publish_date": "2026-12-02",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1796-00120-206754.html",
-      "summary": "将军们好： \n\n 以下为12月3日停服更新内容，请查收哈~停服时间为上午05：00-07：00。感谢您对《名将杀》的持续支持，抱歉影响将军的游戏体验，停服结束后我们会邮件给将军们发放补偿。 \n\n   \n\n  【新增武将】  \n\n 郭璞 \n\n ——4体力 4手牌上限 东晋 史诗 \n\n 葬书寻龙：回合开始时，查看牌堆顶的3张牌，并选择其中1张放入弃牌堆底。当你打出牌后，若此牌的点数比弃牌堆底的牌小，则",
-      "weight": 18
-    },
-    {
       "title": "12月3日16：25在线更新通知",
       "category": "公告",
       "publish_date": "2026-12-03",
@@ -115,14 +105,24 @@
       "weight": 18
     },
     {
-      "title": "11月19日05：00停服更新预告",
+      "title": "12月10日05：00停服更新预告",
       "category": "公告",
-      "publish_date": "2026-11-18",
+      "publish_date": "2026-12-09",
       "event_start": null,
       "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1794-00118-997953.html",
-      "summary": "将军们好： \n\n 以下为11月19日停服更新内容，请查收哈~停服时间为上午05：00-07：00。感谢您对《名将杀》的持续支持，抱歉影响将军的游戏体验，停服结束后我们会邮件给将军们发放补偿。 \n\n   \n\n  【新增武将】  \n\n 萧思话 \n\n ——4体力 5手牌上限 刘宋 普通 \n\n 仙人啸树：当你打出牌后，若牌堆顶的牌与此牌的花色、点数均不同，你可以将此牌放回牌堆顶，或者交换牌堆顶与牌堆底的牌",
-      "weight": 16
+      "source_url": "https://mjs.ztgame.com/news/002-1796-00124-812691.html",
+      "summary": "将军们好： \n\n 以下为12月10日停服更新内容，请查收哈~停服时间为上午05：00-07：00。感谢您对《名将杀》的持续支持，抱歉影响将军的游戏体验，停服结束后我们会邮件给将军们发放补偿。 \n\n   \n\n  【新增武将】  \n\n 王弘 \n\n ——4体力 5手牌上限 刘宋 稀有 \n\n 琅琊王氏：士族。每轮开始时，你查看士族牌堆顶的5张牌，并且选择获得其中2张牌。 \n\n （士族：游戏开始时，将牌堆顶",
+      "weight": 18
+    },
+    {
+      "title": "周年庆典！上线领周年限定皮肤！",
+      "category": "新闻",
+      "publish_date": "2026-12-15",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/003-1797-00127-320864.html",
+      "summary": "",
+      "weight": 18
     },
     {
       "title": "11月19日21：00在线更新通知",
@@ -182,6 +182,16 @@
       "event_end": null,
       "source_url": "https://mjs.ztgame.com/news/000-1796-0011f-004294.html",
       "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于11月27日19：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下：  \n\n 1.修复武侯讲武模式中回合结束后选项框出现闪烁异常的问题 \n\n 2.修复羊祜轻裘缓带收回装备后不增加手牌上限的异常问题 \n\n 3.修复李矩弃牌阶段弃置削弱牌后下一个回合才触发坞主的问题 \n\n 4.修复游戏开始时祖逖闻鸡起舞的出牌",
+      "weight": 16
+    },
+    {
+      "title": "12月3日05：00停服更新预告",
+      "category": "公告",
+      "publish_date": "2026-12-02",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/000-1796-00120-206754.html",
+      "summary": "将军们好： \n\n 以下为12月3日停服更新内容，请查收哈~停服时间为上午05：00-07：00。感谢您对《名将杀》的持续支持，抱歉影响将军的游戏体验，停服结束后我们会邮件给将军们发放补偿。 \n\n   \n\n  【新增武将】  \n\n 郭璞 \n\n ——4体力 4手牌上限 东晋 史诗 \n\n 葬书寻龙：回合开始时，查看牌堆顶的3张牌，并选择其中1张放入弃牌堆底。当你打出牌后，若此牌的点数比弃牌堆底的牌小，则",
       "weight": 16
     },
     {
