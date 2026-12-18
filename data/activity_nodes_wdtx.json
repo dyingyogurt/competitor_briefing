@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-17 14:50:06",
+  "generated_at": "2026-12-18 14:12:31",
   "days_back": 30,
   "nodes": [
     {
       "title": "预约《三国志：王道天下》赢iPhone Duo折叠屏手机等海量福利！",
       "category": "活动",
-      "publish_date": "2026-12-17",
+      "publish_date": "2026-12-18",
       "event_start": "2026-10-25 12:00:00",
       "event_end": "2026-12-31 23:59:00",
       "source_url": "https://www.taptap.cn/poster/NJb0P2KNdetk?utm_content=aid2218",
@@ -15,19 +15,9 @@
       "weight": 71
     },
     {
-      "title": "12月24日公测上线！晒“同盟备战海报”",
-      "category": "活动",
-      "publish_date": "2026-12-17",
-      "event_start": "2026-11-14 19:48:26",
-      "event_end": "2026-12-17 19:41:00",
-      "source_url": "https://www.taptap.cn/moment/870754734439401038",
-      "summary": "抽奖：京东卡200元*1、京东卡100元*1、《三国志：王道天下》鼠标垫*1",
-      "weight": 71
-    },
-    {
       "title": "参与同盟答题挑战，赢京东卡等好礼",
       "category": "活动",
-      "publish_date": "2026-12-17",
+      "publish_date": "2026-12-18",
       "event_start": "2026-11-21 18:01:48",
       "event_end": "2026-12-24 17:50:00",
       "source_url": "https://www.taptap.cn/moment/873264614719095963",
@@ -37,7 +27,7 @@
     {
       "title": "王道精神，各有所长｜哪一种与你更契合？",
       "category": "活动",
-      "publish_date": "2026-12-17",
+      "publish_date": "2026-12-18",
       "event_start": "2026-12-10 18:21:54",
       "event_end": "2026-12-20 18:00:00",
       "source_url": "https://www.taptap.cn/moment/880155041820837016",
@@ -47,11 +37,21 @@
     {
       "title": "从银幕光影走向三国战场，公测游戏品牌代言",
       "category": "活动",
-      "publish_date": "2026-12-17",
+      "publish_date": "2026-12-18",
       "event_start": "2026-12-15 12:00:00",
       "event_end": "2026-12-21 12:00:00",
       "source_url": "https://www.taptap.cn/moment/881678129960060352",
       "summary": "抽奖：公测绝版鼠标垫x1",
+      "weight": 71
+    },
+    {
+      "title": "刘浩存邀你入局！",
+      "category": "活动",
+      "publish_date": "2026-12-18",
+      "event_start": "2026-12-18 12:00:00",
+      "event_end": "2026-12-24 23:59:00",
+      "source_url": "https://www.taptap.cn/moment/882747669074676353",
+      "summary": "抽奖：200元京东卡*1、50京东卡*1、周边鼠标垫*1",
       "weight": 71
     },
     {
