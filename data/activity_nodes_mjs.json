@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "mjs",
-  "generated_at": "2026-12-20 13:49:19",
+  "generated_at": "2026-12-21 14:42:13",
   "days_back": 30,
   "nodes": [
     {
       "title": "12月签到送好礼",
       "category": "活动",
-      "publish_date": "2026-12-20",
+      "publish_date": "2026-12-21",
       "event_start": "2026-12-01 00:00:00",
       "event_end": "2027-01-01 23:59:59",
       "source_url": "https://www.taptap.cn/events/game-sign/wuqqqceb",
@@ -33,26 +33,6 @@
       "source_url": "https://mjs.ztgame.com/news/https://mjs.ztgame.com/act/znhg/#/",
       "summary": "https://mjs.ztgame.com/act/znhg/#/",
       "weight": 36
-    },
-    {
-      "title": "12月17日22：00在线更新通知",
-      "category": "公告",
-      "publish_date": "2026-12-17",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/00c-1797-0012e-516573.html",
-      "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于12月17日22：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.修复邙山之战和灵智组队结束战斗后回到房间内灵智会被踢出的问题 \n\n 2.修复斛律光装备方天发动落雕都督技能选择额外目标时流程异常的问题 \n\n 3.修复伙伴大面破重围造成的伤害时未触发杀伤效果的问题 \n\n 4.修复身份模式下反贼",
-      "weight": 26
-    },
-    {
-      "title": "12月17日16：00在线更新通知",
-      "category": "公告",
-      "publish_date": "2026-12-17",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1797-0012d-494874.html",
-      "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于12月17日16：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.虎牢关无敌佐助默认勾选义父帖抵扣 \n\n 2.修复主界面左下角邙山破阵快速前往无法跳转的问题 \n\n 3.修复皮肤设置成功后显示异常的问题 \n\n 4.修复移动端的个人信息界面显示异常的问题 \n\n 5.乾坤阁武将来信红点显示优化 \n",
-      "weight": 26
     },
     {
       "title": "第12赛季将于12月15日开启！",
@@ -102,6 +82,26 @@
       "event_end": null,
       "source_url": "https://mjs.ztgame.com/news/008-1797-00128-403941.html",
       "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于12月16日03：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.修复娄昭君九龙之母技能弹窗标题描述异常的问题 \n\n 2.修复娄昭君高明严断取消发动后仍然会发动的问题 \n\n 3.修复曹仁装备玄武盾体力为1时触发誓盟据守技能时无法选择玄武盾的问题 \n\n 4.修复龚行天罚贾南风boss的分享链接",
+      "weight": 21
+    },
+    {
+      "title": "12月17日22：00在线更新通知",
+      "category": "公告",
+      "publish_date": "2026-12-17",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/00c-1797-0012e-516573.html",
+      "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于12月17日22：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.修复邙山之战和灵智组队结束战斗后回到房间内灵智会被踢出的问题 \n\n 2.修复斛律光装备方天发动落雕都督技能选择额外目标时流程异常的问题 \n\n 3.修复伙伴大面破重围造成的伤害时未触发杀伤效果的问题 \n\n 4.修复身份模式下反贼",
+      "weight": 21
+    },
+    {
+      "title": "12月17日16：00在线更新通知",
+      "category": "公告",
+      "publish_date": "2026-12-17",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/000-1797-0012d-494874.html",
+      "summary": "将军们好：  \n\n 感谢各位一直以来的支持与反馈，我们于12月17日16：00完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.虎牢关无敌佐助默认勾选义父帖抵扣 \n\n 2.修复主界面左下角邙山破阵快速前往无法跳转的问题 \n\n 3.修复皮肤设置成功后显示异常的问题 \n\n 4.修复移动端的个人信息界面显示异常的问题 \n\n 5.乾坤阁武将来信红点显示优化 \n",
       "weight": 21
     },
     {
