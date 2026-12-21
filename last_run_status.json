@@ -1,9 +1,9 @@
 {
   "success": true,
-  "message": "已生成 2026-12-20 日报，共 5 个竞品",
-  "date": "2026-12-20",
-  "checked_at": "2026-12-20 13:50:27",
+  "message": "已生成 2026-12-21 日报，共 5 个竞品",
+  "date": "2026-12-21",
+  "checked_at": "2026-12-21 14:43:08",
   "detail": "",
   "competitors_count": 5,
-  "history_days": 145
+  "history_days": 146
 }
