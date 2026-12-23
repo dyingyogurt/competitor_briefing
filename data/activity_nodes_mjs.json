@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "mjs",
-  "generated_at": "2026-12-22 15:16:20",
+  "generated_at": "2026-12-23 14:48:47",
   "days_back": 30,
   "nodes": [
     {
       "title": "12月签到送好礼",
       "category": "活动",
-      "publish_date": "2026-12-22",
+      "publish_date": "2026-12-23",
       "event_start": "2026-12-01 00:00:00",
       "event_end": "2027-01-01 23:59:59",
       "source_url": "https://www.taptap.cn/events/game-sign/wuqqqceb",
@@ -115,16 +115,6 @@
       "weight": 18
     },
     {
-      "title": "11月23日19：40在线更新通知",
-      "category": "公告",
-      "publish_date": "2026-11-23",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1795-0011c-436244.html",
-      "summary": "将军们好： \n\n 感谢各位一直以来的支持与反馈，我们于11月23日19：40完成一次在线更新，您重启游戏客户端后即可生效。  \n\n   \n\n 本次更新内容如下： \n\n 1.修复巅峰赛模式对局中旁观时可以查看到其他角色的身份技能的问题 \n\n 2.修复巅峰赛模式阵亡离开对局会判定异常逃跑的问题 \n\n 3.修复天工造物活动界面打开异常的问题",
-      "weight": 16
-    },
-    {
       "title": "11月26日05：00停服更新预告",
       "category": "公告",
       "publish_date": "2026-11-25",
@@ -192,17 +182,7 @@
       "event_end": null,
       "source_url": "https://mjs.ztgame.com/news/003-1797-00127-320864.html",
       "summary": "",
-      "weight": 13
-    },
-    {
-      "title": "名将杀50,000,000元创作者激励",
-      "category": "新闻",
-      "publish_date": "2026-11-23",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/000-1795-0011a-405047.html",
-      "summary": "将军们好，笼包有个好消息要告诉大家： \n\n 我们准备拿出50,000,000元，做一系列创作者激励活动！11月26日，和第16期创作者活动一起上线。 \n\n   \n\n 名将杀测试快一年了，这一年里笼包发现：  真正玩过、现在还在玩的人，最能把名将杀的乐趣讲明白  。 \n\n 你知道一局酣战有多爽，知道一套武将搭配妙在哪里，也知道轻松全扩、降低氪金压力，玩起来到底轻松多少。 \n\n 所以笼包想把更多激励给",
-      "weight": 9
+      "weight": 10
     },
     {
       "title": "名将杀·武将胜率",
