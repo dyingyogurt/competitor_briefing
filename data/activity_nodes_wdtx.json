@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-23 14:49:40",
+  "generated_at": "2026-12-24 14:58:00",
   "days_back": 30,
   "nodes": [
     {
       "title": "参与同盟答题挑战，赢京东卡等好礼",
       "category": "活动",
-      "publish_date": "2026-12-23",
+      "publish_date": "2026-12-24",
       "event_start": "2026-11-21 18:01:48",
       "event_end": "2026-12-24 17:50:00",
       "source_url": "https://www.taptap.cn/moment/873264614719095963",
@@ -17,7 +17,7 @@
     {
       "title": "刘浩存邀你入局！",
       "category": "活动",
-      "publish_date": "2026-12-23",
+      "publish_date": "2026-12-24",
       "event_start": "2026-12-18 12:00:00",
       "event_end": "2026-12-24 23:59:00",
       "source_url": "https://www.taptap.cn/moment/882747669074676353",
@@ -25,9 +25,19 @@
       "weight": 71
     },
     {
+      "title": "TapTap 官方活动",
+      "category": "活动",
+      "publish_date": "2026-12-24",
+      "event_start": "2026-12-24 11:00:00",
+      "event_end": "2027-01-06 23:59:59",
+      "source_url": "https://www.taptap.cn/act-album/7QUqhB6ktq",
+      "summary": "TapTap 官方活动",
+      "weight": 71
+    },
+    {
       "title": "12月24日公测，下载游戏赢iPhone Duo、苹果耳机等好礼",
       "category": "活动",
-      "publish_date": "2026-12-23",
+      "publish_date": "2026-12-24",
       "event_start": "2026-12-21 18:00:00",
       "event_end": "2027-03-21 23:59:00",
       "source_url": "https://www.taptap.cn/poster/NJuMsweddpNZ?utm_content=aid2382",
@@ -37,7 +47,7 @@
     {
       "title": "快人一步，预下载通道现已开启！",
       "category": "活动",
-      "publish_date": "2026-12-23",
+      "publish_date": "2026-12-24",
       "event_start": "2026-12-21 21:35:58",
       "event_end": "2026-12-27 09:00:00",
       "source_url": "https://www.taptap.cn/moment/884190145819970983",
@@ -45,14 +55,44 @@
       "weight": 71
     },
     {
-      "title": "不活跃角色回收说明及FAQ解答",
+      "title": "军师配将大赛",
+      "category": "活动",
+      "publish_date": "2026-12-24",
+      "event_start": "2026-12-23 23:39:45",
+      "event_end": "2027-01-09 23:59:00",
+      "source_url": "https://www.taptap.cn/moment/884946072449845678",
+      "summary": "抽奖：200元京东卡*1、50京东卡*1、鼠标垫*1",
+      "weight": 71
+    },
+    {
+      "title": "欧皇晒橙卡",
+      "category": "活动",
+      "publish_date": "2026-12-24",
+      "event_start": "2026-12-24 01:56:40",
+      "event_end": "2027-01-09 23:59:00",
+      "source_url": "https://www.taptap.cn/moment/884980529672227239",
+      "summary": "抽奖：200元京东卡*1、50京东卡*1、鼠标垫*1",
+      "weight": 71
+    },
+    {
+      "title": "公测BUG反馈与建议征集 反馈有礼",
+      "category": "活动",
+      "publish_date": "2026-12-24",
+      "event_start": "2026-12-24 02:00:01",
+      "event_end": "2027-01-05 23:59:00",
+      "source_url": "https://www.taptap.cn/moment/884981372102381216",
+      "summary": "抽奖：200元京东卡*1、50京东卡*1、绝版精美周边*1",
+      "weight": 71
+    },
+    {
+      "title": "不活跃角色回收说明",
       "category": "活动",
       "publish_date": "2026-12-22",
       "event_start": "2026-12-24 10:00:00",
       "event_end": "2026-12-24 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18755",
       "summary": "各位主公：\r\n \r\n《三国志：王道天下》将于12月24日10点正式开启公测！\r\n为保障区服内的生态稳定，也为给...",
-      "weight": 64
+      "weight": 66
     },
     {
       "title": "12月24日公测福利前瞻，海量福利请查收！",
@@ -62,7 +102,17 @@
       "event_end": "2026-12-24 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18749",
       "summary": "《三国志：王道天下》将于12月24日正式公测，预下载将于12月22日0点正式开启。\r\n为助主公征战沙场，公测期间我们备下...",
-      "weight": 64
+      "weight": 66
+    },
+    {
+      "title": "品牌代言人段奕宏邀你入局！",
+      "category": "活动",
+      "publish_date": "2026-12-20",
+      "event_start": "2026-12-24 00:00:00",
+      "event_end": "2026-12-24 23:59:59",
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18746",
+      "summary": "《三国志：王道天下》将于12月24日正式公测！\r\n段奕宏作为品牌代言人，邀诸位主公共弈王道。\r\n从韩信到吕不韦，段奕宏曾...",
+      "weight": 61
     },
     {
       "title": "公测常见问题FAQ速递",
@@ -72,7 +122,7 @@
       "event_end": "2026-12-24 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18745",
       "summary": "各位主公：\r\n《三国志：王道天下》将于12月24日10点正式开启公测！\r\n支持PC、安卓官服、iOS官服、鸿蒙官服（Ha...",
-      "weight": 59
+      "weight": 61
     },
     {
       "title": "《三国志：王道天下》首批服务器名称公布",
@@ -82,7 +132,7 @@
       "event_end": "2026-12-24 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18740",
       "summary": "《三国志：王道天下》将于12月24日10点正式开启公测！\r\n \r\n今天我们公布12月24日首批开启的区服名称，...",
-      "weight": 59
+      "weight": 61
     },
     {
       "title": "老盟友，新征程！千盟集结备战公测",
@@ -92,7 +142,7 @@
       "event_end": "2026-12-24 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18738",
       "summary": "《三国志：王道天下》公测将启，千盟齐聚，备战12月24日公测。\r\n一场值得期待的三国征途，少不了旗鼓相当的对手，也少不了...",
-      "weight": 59
+      "weight": 61
     },
     {
       "title": "同袍共聚，王道授旗｜各路强盟相约《三国志：王道天下》",
@@ -102,7 +152,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18739",
       "summary": "一面旗帜，对同盟来说意味着什么？\r\n它是盟友们共同的名字，是并肩作战时的归属，也是大家再次集结、踏上新征程的约定。\r\n这...",
-      "weight": 41
+      "weight": 36
     },
     {
       "title": "不上渠道，让利玩家|12月22日即将开启预下载&四端互通规则说明",
@@ -112,7 +162,27 @@
       "event_end": "2026-12-22 23:59:59",
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18744",
       "summary": "《三国志：王道天下》即将于12月24日10点正式开启公测！\r\n今天跟各位主公预告我们的预下载平台和互通规则：\r\n&nbs...",
-      "weight": 36
+      "weight": 31
+    },
+    {
+      "title": "开服公告",
+      "category": "公告",
+      "publish_date": "2026-12-24",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18767",
+      "summary": "各位主公：\r\n \r\n三国群雄起，四海待君临。\r\n欢迎主公来到光荣特库摩正版授权的年度策略游戏新作《三国志：...",
+      "weight": 31
+    },
+    {
+      "title": "平台互通公告",
+      "category": "公告",
+      "publish_date": "2026-12-24",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18766",
+      "summary": "各位主公：\r\n \r\n在《三国志：王道天下》游戏内，使用官方账号（即bilibili账号）登录的主公们可以在...",
+      "weight": 31
     },
     {
       "title": "预下载期间服务器新增说明",
@@ -122,7 +192,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18757",
       "summary": "各位主公：\r\n感谢主公们对《三国志：王道天下》的信赖与支持。主公们的热情远超我们预估开启的服务器数量，为了让更多主公能提...",
-      "weight": 31
+      "weight": 26
     },
     {
       "title": "官方平台预下载已开启！",
@@ -132,7 +202,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18753",
       "summary": "各位主公：\r\n《三国志：王道天下》全平台预下载通道已开启！\r\n \r\n为保障第一时间落洲选区，请各位主公从官...",
-      "weight": 31
+      "weight": 26
     },
     {
       "title": "《三国志：王道天下》公平运营声明",
@@ -142,7 +212,17 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18750",
       "summary": "各位主公：\r\n我们致力于营造健康公平的游戏环境，保障各位主公的游戏体验。《三国志：王道天下》运营团队在游戏运营过程中，将...",
-      "weight": 31
+      "weight": 26
+    },
+    {
+      "title": "喊上老盟友，迎战新对手，刘浩存邀你共赴王道",
+      "category": "资讯",
+      "publish_date": "2026-12-24",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18768",
+      "summary": "“主公，该你入局了。”\r\n \r\n这一次，随《三国志：王道天下》品牌代言人刘浩存一道，重...",
+      "weight": 24
     },
     {
       "title": "刘浩存邀你入局！王道品牌代言人正式亮相",
@@ -152,7 +232,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18743",
       "summary": "三国新局，即将开启！\r\n刘浩存正式出任《三国志：王道天下》品牌代言人！\r\n银幕之上，她演绎不同角色的人生；游戏之中，她邀...",
-      "weight": 19
+      "weight": 14
     },
     {
       "title": "与全国顶尖商学院MBA、EMBA企业家一起出发备战公测！《三国志：王道天下》×戈21联动合作品牌片上线！",
@@ -162,7 +242,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18742",
       "summary": "戈壁无界，王道无疆。\r\n两千年前，这里走过军队；今天，这里走过决策者。\r\n \r\n一场合作，始于同一群人的精神契...",
-      "weight": 19
+      "weight": 14
     },
     {
       "title": "公测同盟备战曲上线，真栗以歌赴战!",
@@ -172,7 +252,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18741",
       "summary": "《三国志：王道天下》公测同盟备战曲《王道赋》 ，今日上线！\r\n公测将启，新的征途即将展开。对主公们而言，出征不仅是奔赴战...",
-      "weight": 19
+      "weight": 14
     },
     {
       "title": "新周刊专访王道精神推荐官：各有王道，共赴天下",
@@ -182,7 +262,7 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18737",
       "summary": "六神磊磊、付鹏、安森垚、Sky 李晓峰、吴晓波——五位《三国志：王道天下》的王道精神推荐官，接受...",
-      "weight": 19
+      "weight": 14
     },
     {
       "title": "吴晓波邀你入局｜一城一池皆有取舍，进退之间自有王道",
@@ -202,36 +282,6 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18723",
       "summary": "从历史中的山川关隘，到地图上的行军路线，安森垚总能透过地势的起伏，看到故事背后的另一番天地。\r\n作为地理历史科普博主，他...",
-      "weight": 11
-    },
-    {
-      "title": "付鹏邀你入局｜选适合自己的路，赴属于自己的三国",
-      "category": "资讯",
-      "publish_date": "2026-12-12",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18722",
-      "summary": "面对一个选择，付鹏习惯先想清楚：自己想要什么，愿意投入多少，又能从中获得什么。\r\n作为宏观经济学家，他长期关注着人们在不...",
-      "weight": 11
-    },
-    {
-      "title": "李晓峰邀你入局｜观战局之变，寻破局之机",
-      "category": "资讯",
-      "publish_date": "2026-12-12",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18721",
-      "summary": "SKY李晓峰曾多次在电竞世界赛场上夺冠，经历过无数瞬息万变的对局。作为一名职业选手，他深知胜负不只取决于双方实力，更取决...",
-      "weight": 11
-    },
-    {
-      "title": "六神磊磊邀你入局｜不争一人之强，方见王道",
-      "category": "资讯",
-      "publish_date": "2026-12-12",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18720",
-      "summary": "从武侠世界里的江湖人物，到三国战场上的英雄豪杰，六神磊磊总能从熟悉的故事里，读出人物抉择背后的谋划与布局。\r\n ...",
       "weight": 11
     }
   ]
