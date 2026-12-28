@@ -13486,5 +13486,117 @@
       "taptap_rating": 7.4,
       "taptap_review_count": 2191
     }
+  },
+  "2026-12-28": {
+    "yjc": {
+      "name": "三国杀一将成名",
+      "version": "6.5.0.1",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 2.65275,
+      "review_avg_rating": 4.75,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 74,
+        "negative": 110,
+        "neutral": 100,
+        "mixed": 26
+      },
+      "bilibili_comment_count": 30,
+      "taptap_rating": 3.3,
+      "taptap_review_count": 6498
+    },
+    "mjs": {
+      "name": "名将杀",
+      "version": "1.1.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 4.47065,
+      "review_avg_rating": 3.75,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 31,
+        "negative": 41,
+        "neutral": 1819,
+        "mixed": 6
+      },
+      "bilibili_comment_count": 28,
+      "taptap_rating": 8.3,
+      "taptap_review_count": 6535
+    },
+    "yxs": {
+      "name": "英雄杀",
+      "version": "4.32.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 3.33118,
+      "review_avg_rating": 4.0,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 5,
+        "negative": 1,
+        "neutral": 59,
+        "mixed": 1
+      },
+      "bilibili_comment_count": 27,
+      "taptap_rating": 3.8,
+      "taptap_review_count": 2037
+    },
+    "bjp": {
+      "name": "百将牌",
+      "version": "1.9.0",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 4.2782,
+      "review_avg_rating": 4.5,
+      "review_count": 4,
+      "bilibili_sentiment": {
+        "positive": 60,
+        "negative": 3,
+        "neutral": 491,
+        "mixed": 0
+      },
+      "bilibili_comment_count": 22,
+      "taptap_rating": 7.5,
+      "taptap_review_count": 1612
+    },
+    "wdtx": {
+      "name": "三国志王道天下",
+      "version": "1.0.14",
+      "ranks": {
+        "iOS 总畅销榜": null,
+        "iOS 总免费榜": null,
+        "iOS 游戏畅销榜": null,
+        "iOS 游戏免费榜": null
+      },
+      "app_store_rating": 4.5983,
+      "review_avg_rating": 4.56,
+      "review_count": 50,
+      "bilibili_sentiment": {
+        "positive": 3,
+        "negative": 8,
+        "neutral": 73,
+        "mixed": 0
+      },
+      "bilibili_comment_count": 30,
+      "taptap_rating": 7.4,
+      "taptap_review_count": 2244
+    }
   }
 }
