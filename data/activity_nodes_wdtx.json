@@ -1,13 +1,13 @@
 {
   "source": "mixed",
   "competitor_key": "wdtx",
-  "generated_at": "2026-12-28 15:39:23",
+  "generated_at": "2026-12-29 15:51:36",
   "days_back": 30,
   "nodes": [
     {
       "title": "TapTap 官方活动",
       "category": "活动",
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-29",
       "event_start": "2026-12-24 11:00:00",
       "event_end": "2027-01-06 23:59:59",
       "source_url": "https://www.taptap.cn/act-album/7QUqhB6ktq",
@@ -17,7 +17,7 @@
     {
       "title": "12月24日公测，下载游戏赢iPhone Duo、苹果耳机等好礼",
       "category": "活动",
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-29",
       "event_start": "2026-12-21 18:00:00",
       "event_end": "2027-03-21 23:59:00",
       "source_url": "https://www.taptap.cn/poster/NJuMsweddpNZ?utm_content=aid2382",
@@ -27,7 +27,7 @@
     {
       "title": "军师配将大赛",
       "category": "活动",
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-29",
       "event_start": "2026-12-23 23:39:45",
       "event_end": "2027-01-09 23:59:00",
       "source_url": "https://www.taptap.cn/moment/884946072449845678",
@@ -37,7 +37,7 @@
     {
       "title": "欧皇晒橙卡",
       "category": "活动",
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-29",
       "event_start": "2026-12-24 01:56:40",
       "event_end": "2027-01-09 23:59:00",
       "source_url": "https://www.taptap.cn/moment/884980529672227239",
@@ -47,12 +47,22 @@
     {
       "title": "公测BUG反馈与建议征集 反馈有礼",
       "category": "活动",
-      "publish_date": "2026-12-28",
+      "publish_date": "2026-12-29",
       "event_start": "2026-12-24 02:00:01",
       "event_end": "2027-01-05 23:59:00",
       "source_url": "https://www.taptap.cn/moment/884981372102381216",
       "summary": "抽奖：200元京东卡*1、50京东卡*1、绝版精美周边*1",
       "weight": 71
+    },
+    {
+      "title": "《三国志：王道天下》12月30日停服更新预告",
+      "category": "活动",
+      "publish_date": "2026-12-28",
+      "event_start": "2026-12-30 00:00:00",
+      "event_end": "2026-12-30 23:59:59",
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18781",
+      "summary": "各位主公：\r\n \r\n为了给主公带来更好的游戏体验，我们将于12月30日（周三）凌晨2:00至6:00进行停...",
+      "weight": 64
     },
     {
       "title": "同袍共聚，王道授旗｜各路强盟相约《三国志：王道天下》",
@@ -85,13 +95,13 @@
       "weight": 31
     },
     {
-      "title": "品牌代言人段奕宏邀你入局！",
+      "title": "公测常见问题FAQ速递",
       "category": "活动",
       "publish_date": "2026-12-20",
-      "event_start": "2026-12-24 00:00:00",
+      "event_start": "2026-12-24 10:00:00",
       "event_end": "2026-12-24 23:59:59",
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18746",
-      "summary": "《三国志：王道天下》将于12月24日正式公测！\r\n段奕宏作为品牌代言人，邀诸位主公共弈王道。\r\n从韩信到吕不韦，段奕宏曾...",
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18745",
+      "summary": "各位主公：\r\n《三国志：王道天下》将于12月24日10点正式开启公测！\r\n支持PC、安卓官服、iOS官服、鸿蒙官服（Ha...",
       "weight": 28
     },
     {
@@ -175,16 +185,6 @@
       "weight": 21
     },
     {
-      "title": "明星玩家集结王道战场，共赴王道之约！",
-      "category": "资讯",
-      "publish_date": "2026-12-25",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18775",
-      "summary": "公测开启，群星已至！\r\n随着王道战场全面开启，越来越多明星玩家、资深玩家与策略爱好者加入其中，与各位主公一同开荒破局、结...",
-      "weight": 19
-    },
-    {
       "title": "喊上老盟友，迎战新对手，刘浩存邀你共赴王道",
       "category": "资讯",
       "publish_date": "2026-12-24",
@@ -192,6 +192,16 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18768",
       "summary": "“主公，该你入局了。”\r\n \r\n这一次，随《三国志：王道天下》品牌代言人刘浩存一道，重...",
+      "weight": 14
+    },
+    {
+      "title": "明星玩家集结王道战场，共赴王道之约！",
+      "category": "资讯",
+      "publish_date": "2026-12-25",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18775",
+      "summary": "公测开启，群星已至！\r\n随着王道战场全面开启，越来越多明星玩家、资深玩家与策略爱好者加入其中，与各位主公一同开荒破局、结...",
       "weight": 14
     },
     {
@@ -242,16 +252,6 @@
       "event_end": null,
       "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18724",
       "summary": "在吴晓波笔下，商业世界的起伏，往往与一次次的抉择息息相关。\r\n他曾受邀撰写《腾讯传》《茅台传》，写《激荡三十年》《大败局...",
-      "weight": 9
-    },
-    {
-      "title": "安森垚邀你入局｜观山川之势，寻制胜之道",
-      "category": "资讯",
-      "publish_date": "2026-12-12",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://game.bilibili.com/sgz/news/?news_detail_id=18723",
-      "summary": "从历史中的山川关隘，到地图上的行军路线，安森垚总能透过地势的起伏，看到故事背后的另一番天地。\r\n作为地理历史科普博主，他...",
       "weight": 9
     }
   ]
