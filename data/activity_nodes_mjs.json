@@ -1,9 +1,19 @@
 {
   "source": "mixed",
   "competitor_key": "mjs",
-  "generated_at": "2026-12-29 15:50:43",
+  "generated_at": "2026-12-30 15:31:50",
   "days_back": 30,
   "nodes": [
+    {
+      "title": "12月签到送好礼",
+      "category": "活动",
+      "publish_date": "2026-12-30",
+      "event_start": "2026-12-01 00:00:00",
+      "event_end": "2027-01-01 23:59:59",
+      "source_url": "https://www.taptap.cn/events/game-sign/wuqqqceb",
+      "summary": "12月签到送好礼",
+      "weight": 71
+    },
     {
       "title": "《名将杀》创作者活动第十七期开启！",
       "category": "活动",
@@ -12,17 +22,7 @@
       "event_end": "2027-01-27 23:59:59",
       "source_url": "https://mjs.ztgame.com/news/004-1798-00130-186457.html",
       "summary": "五千万奖池等你来分！《名将杀》第十七期创作者活动正式开启，限定个人形象「浊浪横锋·萌将」上新！ \n\n 新人激励全面加码！小白无门槛参与，首次投稿5条必得50元，单条播放达标还能再赚100+元！ \n\n 现金奖池全面升级！告别排名内卷，参与越多，赚得越多，数据达标直接拿钱，上不封顶！ \n\n 创作者晋升体系上线！奖金、权益层层加码，最高晋升「名将共创人」，直接解锁万元级月度收益与官方直连反馈、武将共创特",
-      "weight": 71
-    },
-    {
-      "title": "12月签到送好礼",
-      "category": "活动",
-      "publish_date": "2026-12-29",
-      "event_start": "2026-12-01 00:00:00",
-      "event_end": "2027-01-01 23:59:59",
-      "source_url": "https://www.taptap.cn/events/game-sign/wuqqqceb",
-      "summary": "12月签到送好礼",
-      "weight": 71
+      "weight": 66
     },
     {
       "title": "周年回顾！翻开你的周年回忆相册",
@@ -175,16 +175,6 @@
       "weight": 11
     },
     {
-      "title": "周年庆典！上线领周年限定皮肤！",
-      "category": "新闻",
-      "publish_date": "2026-12-15",
-      "event_start": null,
-      "event_end": null,
-      "source_url": "https://mjs.ztgame.com/news/003-1797-00127-320864.html",
-      "summary": "",
-      "weight": 10
-    },
-    {
       "title": "名将杀·武将胜率",
       "category": "新闻",
       "publish_date": "2026-12-03",
@@ -193,6 +183,16 @@
       "source_url": "https://mjs.ztgame.com/news/https://mjs.ztgame.com/act/wjsl/",
       "summary": "https://mjs.ztgame.com/act/wjsl/",
       "weight": 9
+    },
+    {
+      "title": "周年庆典！上线领周年限定皮肤！",
+      "category": "新闻",
+      "publish_date": "2026-12-15",
+      "event_start": null,
+      "event_end": null,
+      "source_url": "https://mjs.ztgame.com/news/003-1797-00127-320864.html",
+      "summary": "",
+      "weight": 8
     }
   ]
 }
